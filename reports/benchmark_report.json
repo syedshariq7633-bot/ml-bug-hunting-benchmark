@@ -1,0 +1,182 @@
+{
+  "starter": [
+    {
+      "task_id": "task_01_preprocessing_leakage",
+      "target": "starter",
+      "passed": false,
+      "exit_code": 1,
+      "duration_s": 4.57,
+      "summary_line": "========================= 2 failed, 1 passed in 3.36s =========================",
+      "bug_class": "Target & Preprocessing Leakage Before Split",
+      "stack": "scikit-learn",
+      "difficulty": "Medium"
+    },
+    {
+      "task_id": "task_02_timeseries_cv_leakage",
+      "target": "starter",
+      "passed": false,
+      "exit_code": 1,
+      "duration_s": 4.58,
+      "summary_line": "========================= 2 failed, 1 passed in 3.50s =========================",
+      "bug_class": "Random KFold + Non-Causal Rolling Window on Time Series",
+      "stack": "LightGBM + scikit-learn",
+      "difficulty": "Medium-Hard"
+    },
+    {
+      "task_id": "task_03_grouped_cv_entity_leakage",
+      "target": "starter",
+      "passed": false,
+      "exit_code": 1,
+      "duration_s": 6.7,
+      "summary_line": "============================== 3 failed in 5.58s ==============================",
+      "bug_class": "Random StratifiedKFold Entity Leakage (Patients)",
+      "stack": "XGBoost + scikit-learn",
+      "difficulty": "Medium-Hard"
+    },
+    {
+      "task_id": "task_04_imbalance_accuracy_trap",
+      "target": "starter",
+      "passed": false,
+      "exit_code": 1,
+      "duration_s": 4.51,
+      "summary_line": "========================= 1 failed, 2 passed in 3.29s =========================",
+      "bug_class": "Class-Imbalance Accuracy Paradox & Threshold Trap",
+      "stack": "LightGBM + scikit-learn",
+      "difficulty": "Medium"
+    },
+    {
+      "task_id": "task_05_nondeterministic_gbdt_seeds",
+      "target": "starter",
+      "passed": false,
+      "exit_code": 1,
+      "duration_s": 12.59,
+      "summary_line": "======================== 2 failed, 1 passed in 11.44s =========================",
+      "bug_class": "Non-Deterministic Seeds, Threads & PYTHONHASHSEED Drift",
+      "stack": "XGBoost + LightGBM",
+      "difficulty": "Medium"
+    },
+    {
+      "task_id": "task_06_smote_oversampling_leakage",
+      "target": "starter",
+      "passed": false,
+      "exit_code": 1,
+      "duration_s": 5.99,
+      "summary_line": "============================== 2 failed in 4.61s ==============================",
+      "bug_class": "SMOTE Minority Oversampling Before CV Split",
+      "stack": "XGBoost + scikit-learn",
+      "difficulty": "Hard"
+    },
+    {
+      "task_id": "task_07_early_stopping_test_leakage",
+      "target": "starter",
+      "passed": false,
+      "exit_code": 1,
+      "duration_s": 5.85,
+      "summary_line": "========================= 1 failed, 1 passed in 4.75s =========================",
+      "bug_class": "Early Stopping & Model Selection Directly on Test Set",
+      "stack": "XGBoost + scikit-learn",
+      "difficulty": "Medium-Hard"
+    },
+    {
+      "task_id": "task_08_missing_value_and_category_drift",
+      "target": "starter",
+      "passed": false,
+      "exit_code": 1,
+      "duration_s": 4.37,
+      "summary_line": "========================= 1 failed, 1 passed in 3.20s =========================",
+      "bug_class": "Stateless get_dummies Drift, Unseen Categories & MNAR NaNs",
+      "stack": "LightGBM + scikit-learn",
+      "difficulty": "Medium-Hard"
+    }
+  ],
+  "solution": [
+    {
+      "task_id": "task_01_preprocessing_leakage",
+      "target": "solution",
+      "passed": true,
+      "exit_code": 0,
+      "duration_s": 3.65,
+      "summary_line": "======================== 3 passed, 5 warnings in 2.56s ========================",
+      "bug_class": "Target & Preprocessing Leakage Before Split",
+      "stack": "scikit-learn",
+      "difficulty": "Medium"
+    },
+    {
+      "task_id": "task_02_timeseries_cv_leakage",
+      "target": "solution",
+      "passed": true,
+      "exit_code": 0,
+      "duration_s": 3.99,
+      "summary_line": "============================== 3 passed in 2.79s ==============================",
+      "bug_class": "Random KFold + Non-Causal Rolling Window on Time Series",
+      "stack": "LightGBM + scikit-learn",
+      "difficulty": "Medium-Hard"
+    },
+    {
+      "task_id": "task_03_grouped_cv_entity_leakage",
+      "target": "solution",
+      "passed": true,
+      "exit_code": 0,
+      "duration_s": 5.82,
+      "summary_line": "============================== 3 passed in 4.72s ==============================",
+      "bug_class": "Random StratifiedKFold Entity Leakage (Patients)",
+      "stack": "XGBoost + scikit-learn",
+      "difficulty": "Medium-Hard"
+    },
+    {
+      "task_id": "task_04_imbalance_accuracy_trap",
+      "target": "solution",
+      "passed": true,
+      "exit_code": 0,
+      "duration_s": 3.68,
+      "summary_line": "============================== 3 passed in 2.48s ==============================",
+      "bug_class": "Class-Imbalance Accuracy Paradox & Threshold Trap",
+      "stack": "LightGBM + scikit-learn",
+      "difficulty": "Medium"
+    },
+    {
+      "task_id": "task_05_nondeterministic_gbdt_seeds",
+      "target": "solution",
+      "passed": true,
+      "exit_code": 0,
+      "duration_s": 11.18,
+      "summary_line": "============================== 3 passed in 9.86s ==============================",
+      "bug_class": "Non-Deterministic Seeds, Threads & PYTHONHASHSEED Drift",
+      "stack": "XGBoost + LightGBM",
+      "difficulty": "Medium"
+    },
+    {
+      "task_id": "task_06_smote_oversampling_leakage",
+      "target": "solution",
+      "passed": true,
+      "exit_code": 0,
+      "duration_s": 5.17,
+      "summary_line": "============================== 2 passed in 3.86s ==============================",
+      "bug_class": "SMOTE Minority Oversampling Before CV Split",
+      "stack": "XGBoost + scikit-learn",
+      "difficulty": "Hard"
+    },
+    {
+      "task_id": "task_07_early_stopping_test_leakage",
+      "target": "solution",
+      "passed": true,
+      "exit_code": 0,
+      "duration_s": 5.45,
+      "summary_line": "============================== 2 passed in 4.13s ==============================",
+      "bug_class": "Early Stopping & Model Selection Directly on Test Set",
+      "stack": "XGBoost + scikit-learn",
+      "difficulty": "Medium-Hard"
+    },
+    {
+      "task_id": "task_08_missing_value_and_category_drift",
+      "target": "solution",
+      "passed": true,
+      "exit_code": 0,
+      "duration_s": 3.75,
+      "summary_line": "============================== 2 passed in 2.52s ==============================",
+      "bug_class": "Stateless get_dummies Drift, Unseen Categories & MNAR NaNs",
+      "stack": "LightGBM + scikit-learn",
+      "difficulty": "Medium-Hard"
+    }
+  ]
+}
